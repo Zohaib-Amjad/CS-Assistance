@@ -20,6 +20,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from werkzeug.security import check_password_hash, generate_password_hash
 
+import utils.transport
+import utils.session
 BASE_DIR = Path(__file__).resolve().parent
 DB_PATH = Path(
     os.environ.get(
